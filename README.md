@@ -1,2 +1,2 @@
 # Java-code
-A collection of java solutions for DSA,nincluding Leetcode Problems, Striver problems, and java coding practice [all about jva]
+A collection of java solutions for DSA,nincluding Leetcode Problems, Striver problems, and java coding practice [all about java]
